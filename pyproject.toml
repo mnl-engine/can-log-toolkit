@@ -7,7 +7,7 @@ name = "canlog"
 version = "0.1.0"
 description = "Decode, summarize and plot SAE J1939 CAN logs"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = ["matplotlib>=3.5"]
 
