@@ -17,7 +17,7 @@ marked directly on the timeline.
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/can-log-toolkit
+git clone https://github.com/mnl-engine/can-log-toolkit
 cd can-log-toolkit
 pip install -e .
 ```
