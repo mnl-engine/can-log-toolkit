@@ -1,5 +1,7 @@
 # canlog
 
+![tests](https://github.com/mnl-engine/can-log-toolkit/actions/workflows/ci.yml/badge.svg)
+
 A small, dependency-light Python toolkit for decoding, summarizing and plotting **SAE J1939** CAN logs
 (SocketCAN `candump -L` format or simple CSV).
 
